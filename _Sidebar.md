@@ -1,1 +1,0 @@
-[Apple Watch HIG](https://developer.apple.com/watchos/human-interface-guidelines/overview/)
